@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
     AMOUNT_LIMIT_IMAGE: process.env.AMOUNT_LIMIT_IMAGE,
     CLIENT_WEB: isProduction ? process.env.CLIENT_WEB : 'http://localhost:3000'
   },
-  output: 'export',
+  output: 'standalone',
   images: {
     unoptimized: isProduction,
     path: '/_next/image',
